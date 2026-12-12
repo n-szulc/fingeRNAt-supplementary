@@ -13,6 +13,7 @@ Repository with data and complete pipelines to reproduce results from *fingeRNAt
   - [Saving Jupyter Notebook](#saving-jupyter-notebook)
   - [Closing Jupyter Notebook](#closing-jupyter-notebook)
   - [Further reading](#further-reading)
+  - [Acknowledgments](#acknowledgments)
 <!-- TOC END -->
 
 
@@ -133,3 +134,7 @@ To close Jupyter Notebook, close the tab and shut down it's kernel in the termin
 ## Further reading
 
 More information about Jupyter Notebooks may be found at [jupyter.org](https://jupyter.org) or in the article [Using interactive digital notebooks for bioscience and informatics education](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1008326).
+
+## Acknowledgments
+
+This research was supported by the Foundation for Polish Science and the EU European Regional Development Fund (grant number POIR.04.04.00-00-3CF0/16 to J.M.B.) and National Science Centre, Poland (grant number 2020/39/B/NZ2/03127 to F.S.).
